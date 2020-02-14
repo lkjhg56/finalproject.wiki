@@ -22,3 +22,5 @@
   + 등록(SunEditor), 조회(검색, 네비게이터, 카테고리별 게시판), 수정, 삭제
   + 댓글(등록, 수정, 삭제)
   + 파일 등록, 수정, 삭제
+
+ERD : <https://www.erdcloud.com/d/jiFTPBazMZZpinuW7/>
