@@ -22,8 +22,8 @@
   + Level 6   : 400  Point  
   + Level 7   : 800  Point  
   + Level 8   : 1600 Point  
-  + Level 9   : 1600 Point  
-  + Level 10  : 3200 Point  
+  + Level 9   : 3200 Point  
+  + Level 10  : 6400 Point  
 
 ## 디자인 토의
   + 메인 프레임 결정 됨(로고(Q Master), 컬러(색상 개수), 메인 사진)
