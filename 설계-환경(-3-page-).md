@@ -4,7 +4,7 @@
 ##### Language  : Java 1.8, HTML5, CSS, Java Script
 ##### Framework : SpringFramework 5.2.2
 ##### Database : Oracle 11g, sql Developer
-##### Server : Apache Tomcat 9
+##### Server : Apache Tomcat 9.0
 ##### Design Tool : Erdcloud, draw-io, kakaoOven
 ##### Library : commons-fileupload, jackson, MyBatis, Maven, ojdbc6,Log4j, JavaMail API, Bootstrap4, jQuery 3.4.1, Ajax
 ##### 형상관리 : Git, GitHub 
