@@ -2,6 +2,8 @@
 ## 개요
 ## 홈페이지 목적
 ## 시장 조사 내용
+##### 문제풀이닷컴(https://quz.co.kr/)
+##### 백준(https://www.acmicpc.net/)
 ## 개발환경
 ##### 운영체제 : Window10
 ##### IDE : STS 3.9.11, Eclipse
