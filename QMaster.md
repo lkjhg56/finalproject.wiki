@@ -1,13 +1,16 @@
 # 홈페이지 소개
-### 홈페이지 개발 목적
+
+## 홈페이지 개발 목적
 ##### 홈페이지 유저들이 다양한 문제를 내서 타 이용자가 맞출 수 있으며, 
 ##### 운영진에서 제출한 프리미엄 문제를 결제 기능을 통하여 풀 수 있도록 개발하였습니다.
 ##### 프리미엄 문제는 각종 국가자격증 기출 문제를 풀어볼 수 있으며, 문제 해결 후
 ##### 상세한 해설과 타 유저와의 순위 비교를 해볼 수 있습니다.
-### 시장 조사 내용
+
+## 시장 조사 내용
 ##### 문제풀이닷컴(https://quz.co.kr/)
 ##### 백준(https://www.acmicpc.net/)
-### 개발환경
+
+## 개발환경
 ##### 운영체제 : Window10
 ##### IDE : STS 3.9.11, Eclipse
 ##### Language : Java 1.8, HTML5, CSS, Java Script
@@ -17,6 +20,7 @@
 ##### Design Tool : Erdcloud, draw-io, kakaoOven
 ##### Library : jQuery 3.4.1, Ajax, Bootstrap4, ojdbc6, MyBatis, Maven, commons-fileupload, jackson,  Log4j, JavaMail API
 ##### 형상관리 : Git, GitHub
+
 ## Diagrams
 + 데이터베이스 다이어그램 
 + 유스케이스 다이어그램
