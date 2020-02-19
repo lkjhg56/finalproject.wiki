@@ -10,7 +10,7 @@
 ##### Database : Oracle 11g, sql Developer
 ##### Server : Apache Tomcat 9.0
 ##### Design Tool : Erdcloud, draw-io, kakaoOven
-##### Library : commons-fileupload, jackson, MyBatis, Maven, ojdbc6,Log4j, JavaMail API, Bootstrap4, jQuery 3.4.1, Ajax
+##### Library : jQuery 3.4.1, Ajax, Bootstrap4, ojdbc6, MyBatis, Maven, commons-fileupload, jackson,  Log4j, JavaMail API
 ##### 형상관리 : Git, GitHub
 ## Diagrams
 + 데이터베이스 다이어그램 
