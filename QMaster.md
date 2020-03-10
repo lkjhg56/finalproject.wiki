@@ -25,11 +25,29 @@
 ##### 형상관리 : Git, GitHub
 ***
 ## Diagrams
-+ 데이터베이스 다이어그램 
++ 데이터베이스 다이어그램  
+[- ERDCloud 이동하기](https://www.erdcloud.com/d/jiFTPBazMZZpinuW7)
+
++ 회원 ERD
+ <img src="https://user-images.githubusercontent.com/56664396/76288093-4a334f00-62e9-11ea-8805-af40e520c3c5.png" alt="user" width="600" height="800">
+
+  + 보드 ERD
+  <img src="https://user-images.githubusercontent.com/56664396/76288086-469fc800-62e9-11ea-848f-96e437ff05ef.png" alt="board" width="600" height="300">
+
+   + 유저문제 ERD
+<img src="https://user-images.githubusercontent.com/56664396/76288096-4bfd1280-62e9-11ea-8e42-8c95f948ae8d.png" alt="Userquestion" width="600" height="400">
+
+   + 프리미엄 문제 ERD
+<img src="https://user-images.githubusercontent.com/56664396/76288091-49022200-62e9-11ea-961c-2ba3654f631b.png" alt="premium" width="600" height="600">
+
+   + 결제 ERD
+<img src="https://user-images.githubusercontent.com/56664396/76288088-47d0f500-62e9-11ea-91bf-a20b37a88972.png" alt="pay" width="600" height="250">
+
 + 유스케이스 다이어그램
+
 + 시퀀스 다이어그램
   + 문제 등록
-![regist](https://user-images.githubusercontent.com/56664396/76283557-3fbf8800-62de-11ea-83a7-3057ef1419af.png)
+![regist](https://user-images.githubusercontent.com/56664396/76283557-3fbf8800-62de-11ea-83a7-3057ef1419af.png) {: width="100" height="100"}
 
   + 문제 풀이
 ![solve](https://user-images.githubusercontent.com/56664396/76283564-41894b80-62de-11ea-8585-bc9ec0c066cf.png)
