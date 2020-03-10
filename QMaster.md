@@ -1,5 +1,4 @@
 # 홈페이지 소개
-
 ## 홈페이지 개발 목적
 ##### 홈페이지 유저들이 다양한 문제를 내서 타 이용자가 맞출 수 있으며, 
 ##### 운영진에서 제출한 프리미엄 문제를 결제 기능을 통하여 풀 수 있도록 개발하였습니다.
@@ -29,5 +28,13 @@
 + 데이터베이스 다이어그램 
 + 유스케이스 다이어그램
 + 시퀀스 다이어그램
+  + 문제 등록
+![regist](https://user-images.githubusercontent.com/56664396/76283557-3fbf8800-62de-11ea-83a7-3057ef1419af.png)
+
+  + 문제 풀이
+![solve](https://user-images.githubusercontent.com/56664396/76283564-41894b80-62de-11ea-8585-bc9ec0c066cf.png)
+
+  + 문제 결제  
+![pay](https://user-images.githubusercontent.com/56664396/76283566-43530f00-62de-11ea-8ada-94e049528786.png)
 
 ###### 참고 홈페이지 ``https://github.com/hiphop5782/kh2/tree/master/portfolio ``
